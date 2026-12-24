@@ -1,566 +1,231 @@
+\<escape>\<!-- =========================================================
+&#x20; ENG. OSAMA ALTUHAIF — GITHUB PROFILE
+&#x20; Repository: OsamaAltuhaif
+&#x20; File: README.md
+\========================================================= -->\</escape>
 
-from __future__ import annotations
-
-from dataclasses import dataclass
-from pathlib import Path
-from textwrap import dedent
-from typing import Iterable
-
-
-# ============================================================
-# PROJECT CONFIGURATION
-# ============================================================
-
-@dataclass(frozen=True)
-class Profile:
-    name: str = "Osama Altuhaif"
-    username: str = "OsamaAltuhaif"
-    email: str = "TuhaifSoft@gmail.com"
-    location: str = "Yemen"
-
-    github: str = "https://github.com/OsamaAltuhaif"
-    linkedin: str = (
-        "https://www.linkedin.com/in/osama-altuhaif"
-    )
-
-    output: str = "README.md"
-
-
-PROFILE = Profile()
-
-THEME = {
-    "background": "090D16",
-    "primary": "00D8FF",
-    "secondary": "0F2942",
-    "text": "FFFFFF",
-    "accent": "38BDF8",
-}
-
-BADGE_STYLE = "for-the-badge"
-
-
-# ============================================================
-# TECHNOLOGY DATA
-# ============================================================
-
-TECHNOLOGIES = {
-    "Mobile Engineering": [
-        ("Flutter", "02569B", "flutter"),
-        ("Dart", "0175C2", "dart"),
-        ("Java", "E76F00", "openjdk"),
-    ],
-
-    "Backend Engineering": [
-        ("C#", "68217A", "csharp"),
-        ("ASP.NET Core", "512BD4", "dotnet"),
-        ("Python", "3776AB", "python"),
-    ],
-
-    "Frontend Engineering": [
-        ("JavaScript", "F7DF1E", "javascript"),
-        ("HTML5", "E34F26", "html5"),
-        ("CSS3", "1572B6", "css3"),
-    ],
-
-    "Database Engineering": [
-        ("PostgreSQL", "4169E1", "postgresql"),
-        ("SQL Server", "CC2927", "microsoftsqlserver"),
-        ("MongoDB", "47A248", "mongodb"),
-        ("Firebase", "FFCA28", "firebase"),
-    ],
-}
-
-
-DATABASES = [
-    {
-        "name": "PostgreSQL",
-        "category": "Relational Database",
-        "strength": "ACID, JSONB, indexing and concurrency",
-        "use": "Transactional systems and scalable APIs",
-    },
-    {
-        "name": "SQL Server",
-        "category": "Enterprise RDBMS",
-        "strength": "T-SQL, enterprise tooling and integration",
-        "use": "Business applications and enterprise systems",
-    },
-    {
-        "name": "MongoDB",
-        "category": "Document Database",
-        "strength": "Flexible schemas and aggregation pipelines",
-        "use": "Document-oriented and flexible data workloads",
-    },
-]
+\<div align="center">
 
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07111F,50:0E7490,100:22D3EE&text=OSAMA%20ALTUHAIF&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Mobile%20%7C%20Backend%20%7C%20Web&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:07111F,50:0E7490,100:22D3EE\&text=OSAMA%20ALTUHAIF\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Mobile%20%7C%20Backend%20%7C%20Web\&descAlignY=58\&descSize=15\&animation=fadeIn)" width="100%" />
 
-ENGINEERING_PRINCIPLES = [
-    "Requirements analysis and system decomposition",
-    "Domain modeling and entity relationships",
-    "Separation of concerns and modular architecture",
-    "REST API design and contract consistency",
-    "Authentication and authorization boundaries",
-    "Database normalization and indexing strategies",
-    "Asynchronous programming and concurrency",
-    "Input validation and centralized error handling",
-    "Testing, debugging and performance optimization",
-    "Documentation and maintainable delivery",
-]
+\<a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+software+with+purpose.;Turning+ideas+into+working+systems.;Mobile+%7C+Backend+%7C+Web+Development.;Always+learning.+Always+engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=750\&lines=Building+software+with+purpose.;Turning+ideas+into+working+systems.;Mobile+%7C+Backend+%7C+Web+Development.;Always+learning.+Always+engineering)." alt="Typing SVG" />
+\</a>
 
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/osama-altuhaif](https://www.linkedin.com/in/osama-altuhaif)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:TuhaifSoft\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-0891B2?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/OsamaAltuhaif](https://github.com/OsamaAltuhaif)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-# ============================================================
-# MARKDOWN UTILITIES
-# ============================================================
+\<sub>📍 Yemen · Software Engineering & Development\</sub>
 
-class MarkdownBuilder:
+\</div>
 
-    def __init__(self):
-        self.sections: list[str] = []
+---
 
-    def add(self, content: str = "") -> None:
-        self.sections.append(content.strip("\n"))
+## `01 / ABOUT ME`
 
-    def heading(self, title: str, level: int = 2) -> None:
-        self.add(f'{"#" * level} {title}')
+I'm **Eng. Osama Altuhaif**, an IT graduate and software developer from Yemen, interested in building practical, reliable, and maintainable software solutions.
 
-    def divider(self) -> None:
-        self.add("---")
+My development interests span mobile applications, backend engineering, web technologies, databases, and software architecture.
 
-    def code(self, content: str, language: str) -> None:
-        self.add(
-            f"```{language}\n{dedent(content).strip()}\n```"
-        )
+I enjoy understanding how systems work, connecting different technologies, and turning ideas into useful applications.
 
-    def build(self) -> str:
-        return "\n\n".join(
-            section for section in self.sections if section
-        ) + "\n"
+- 🎓 Bachelor's degree in Information Technology.
+- 💻 Interested in full-stack and cross-platform development.
+- ⚙️ Focused on backend systems, APIs, and database engineering.
+- 📱 Exploring mobile application development.
+- 🚀 Continuously learning and improving my engineering skills.
 
+---
 
-# ============================================================
-# BADGE GENERATOR
-# ============================================================
+## `02 / ENGINEERING DOMAINS`
 
-def create_badge(
-    name: str,
-    color: str,
-    logo: str,
-) -> str:
+\<table>
+\<tr>
+\<td width="33%" valign="top">
 
-    label = name.replace(" ", "%20")
+### 📱 Mobile Development
 
-    return (
-        f"![{name}]"
-        f"(https://img.shields.io/badge/"
-        f"{label}-{color}?style={BADGE_STYLE}"
-        f"&logo={logo}&logoColor=white)"
-    )
+Building cross-platform and mobile applications.
 
+- Flutter
+- Dart
+- Java
+- Firebase
 
-def create_technology_section() -> str:
+\</td>
+\<td width="33%" valign="top">
 
-    output = []
+### ⚙️ Backend Engineering
 
-    for category, technologies in TECHNOLOGIES.items():
+Developing application logic, APIs, and server-side systems.
 
-        output.append(f"### {category}")
+- C#
+- ASP.NET Core
+- Python
+- Java
+- SQL
 
-        badges = [
-            create_badge(name, color, logo)
-            for name, color, logo in technologies
-        ]
+\</td>
+\<td width="33%" valign="top">
 
-        output.append(" ".join(badges))
+### 🌐 Web Development
 
-    return "\n\n".join(output)
-
-
-# ============================================================
-# HEADER SECTION
-# ============================================================
-
-def build_header() -> str:
-
-    return dedent(f"""
-    <div align="center">
+Working with modern web technologies and application interfaces.
 
-    <!-- ENGINEERING PROFILE HEADER -->
-
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:0F2942,100:00D8FF&height=220&section=header&text=OSAMA%20ALTUHAIF&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20MOBILE%20%7C%20BACKEND%20%7C%20DATABASES&descAlignY=62&descSize=15"
-      width="100%"
-      alt="Osama Altuhaif Engineering Profile"
-    />
+- JavaScript
+- HTML5
+- CSS3
+- API Integration
 
-    <a href="{PROFILE.github}">
-      <img
-        src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=00D8FF&center=true&vCenter=true&width=850&height=55&lines=Cross-Platform+Mobile+Development;Backend+Engineering+with+ASP.NET+Core;Relational+and+NoSQL+Database+Engineering;Full-Stack+Software+Development"
-        alt="Engineering Specializations"
-      />
-    </a>
+\</td>
+\</tr>
+\</table>
 
-    <p>
-      <a href="{PROFILE.linkedin}">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-      </a>
-      <a href="{PROFILE.github}">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-      <a href="mailto:{PROFILE.email}">
-        <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-      </a>
-    </p>
+---
 
-    </div>
-    """).strip()
+## `03 / TECHNOLOGY STACK`
 
+### Programming Languages
 
-# ============================================================
-# ABOUT SECTION
-# ============================================================
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cs,python,java,dart,js](https://skillicons.dev/icons?i=cs,python,java,dart,js)" />
+\</p>
 
-def build_about() -> str:
+### Frameworks & Platforms
 
-    return dedent("""
-    ## ⚡ Engineering Profile
+\<p>
+\<img src="[https://skillicons.dev/icons?i=dotnet,flutter,firebase](https://skillicons.dev/icons?i=dotnet,flutter,firebase)" />
+\</p>
 
-    I am a software engineer focused on designing and developing
-    maintainable software systems across mobile, backend, web,
-    and database technologies.
+### Web Technologies
 
-    My engineering interests include:
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
+\</p>
 
-    - Cross-platform mobile application development.
-    - Backend architecture and RESTful API engineering.
-    - Relational and NoSQL database design.
-    - Full-stack application development.
-    - Software architecture and clean code principles.
+### Databases
 
-    My approach emphasizes maintainability, scalability,
-    reliability, and practical engineering solutions.
-    """).strip()
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase](https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase)" />
+\</p>
 
+### Development Tools
 
-# ============================================================
-# ARCHITECTURE SECTION
-# ============================================================
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)" />
+\</p>
 
-def build_architecture() -> str:
+---
 
-    architecture = r"""
-    ┌──────────────────────────────────────────────────────────────┐
-    │                 APPLICATION ECOSYSTEM                        │
-    └──────────────────────────────┬───────────────────────────────┘
-                                   │
-              ┌────────────────────┼────────────────────┐
-              │                    │                    │
-              ▼                    ▼                    ▼
-    ┌──────────────────┐  ┌──────────────────┐  ┌──────────────────┐
-    │ CLIENT LAYER     │  │ SERVICE LAYER    │  │ DATA LAYER       │
-    ├──────────────────┤  ├──────────────────┤  ├──────────────────┤
-    │ Flutter / Dart   │  │ ASP.NET Core     │  │ PostgreSQL       │
-    │ Java             │  │ C#               │  │ SQL Server       │
-    │ HTML / CSS / JS  │  │ REST APIs        │  │ MongoDB          │
-    └────────┬─────────┘  └────────┬─────────┘  └────────┬─────────┘
-             │                     │                     │
-             └─────────────────────┼─────────────────────┘
-                                   │
-                         ┌─────────▼─────────┐
-                         │ INTEGRATION LAYER │
-                         ├───────────────────┤
-                         │ HTTPS / JSON      │
-                         │ Authentication    │
-                         │ Data Access       │
-                         │ Firebase Services │
-                         └───────────────────┘
-    """
+## `04 / SYSTEM THINKING`
 
-    return (
-        "## 🧩 System Architecture\n\n"
-        "A conceptual overview of the technologies and layers "
-        "used in application development.\n\n"
-        f"```text\n{architecture.strip()}\n```"
-    )
+I approach software development as more than writing code.
 
+I value the relationship between application layers, backend services, data storage, and user experience.
 
-# ============================================================
-# DATABASE SECTION
-# ============================================================
+\<div align="center">
 
-def build_database_section() -> str:
-
-    rows = [
-        "| Database | Category | Strengths | Typical Workloads |",
-        "|---|---|---|---|",
-    ]
-
-    for database in DATABASES:
+```text
+             SOFTWARE ENGINEERING
+                      │
+          ┌───────────┼───────────┐
+          │           │           │
+       MOBILE      BACKEND       WEB
+          │           │           │
+       Flutter    ASP.NET Core  JavaScript
+       Dart       Python        HTML / CSS
+          │           │           │
+          └───────────┼───────────┘
+                      │
+                 DATA LAYER
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+     PostgreSQL   SQL Server     MongoDB
+                      │
+                  Firebase
+```
 
-        rows.append(
-            f"| **{database['name']}** "
-            f"| {database['category']} "
-            f"| {database['strength']} "
-            f"| {database['use']} |"
-        )
+\</div>
 
-    return (
-        "## 🗄️ Database Engineering\n\n"
-        + "\n".join(rows)
-    )
+---
 
-
-# ============================================================
-# ENGINEERING STANDARDS
-# ============================================================
-
-def build_engineering_standards() -> str:
+## `05 / GITHUB ANALYTICS`
 
-    items = "\n".join(
-        f"- [ ] {principle}"
-        for principle in ENGINEERING_PRINCIPLES
-    )
+\<div align="center">
 
-    return (
-        "## 📋 Engineering Standards\n\n"
-        "Core engineering practices guiding software delivery:\n\n"
-        + items
-    )
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=OsamaAltuhaif&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=OsamaAltuhaif\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
 
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=OsamaAltuhaif&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=OsamaAltuhaif\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-# ============================================================
-# CODE REFERENCE SECTION
-# ============================================================
+\<img width="75%" src="[https://streak-stats.demolab.com?user=OsamaAltuhaif&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=OsamaAltuhaif\&theme=tokyonight\&hide_border=true)" />
 
-def build_code_examples() -> str:
+\</div>
 
-    return dedent("""
-    ## 💻 Engineering Reference Implementations
+---
 
-    <details>
-    <summary><strong>ASP.NET Core - REST API Pattern</strong></summary>
+## `06 / CONTRIBUTION ACTIVITY`
 
-    ```csharp
-    using Microsoft.AspNetCore.Mvc;
+\<div align="center">
 
-    namespace TuhaifSoft.Api.Controllers;
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=OsamaAltuhaif&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=OsamaAltuhaif\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
 
-    [ApiController]
-    [Route("api/v1/[controller]")]
-    public sealed class ProjectsController : ControllerBase
-    {
-        private readonly IProjectService _service;
+\</div>
 
-        public ProjectsController(IProjectService service)
-        {
-            _service = service;
-        }
+---
 
-        [HttpGet]
-        public async Task<IActionResult> GetAll(
-            CancellationToken cancellationToken)
-        {
-            var projects = await _service.GetAllAsync(
-                cancellationToken);
+## `07 / CURRENT MINDSET`
 
-            return Ok(projects);
-        }
-    }
-    ```
+```yaml
+name: Osama Altuhaif
+role: Software Developer
+education: Bachelor of Information Technology
+location: Yemen
 
-    </details>
+interests:
+  - Software Engineering
+  - Mobile Application Development
+  - Backend Engineering
+  - Web Development
+  - Database Systems
+  - System Architecture
 
-    <details>
-    <summary><strong>Flutter - Repository Pattern</strong></summary>
+philosophy:
+  - Learn continuously
+  - Build practical solutions
+  - Write maintainable code
+  - Understand the whole system
+```
 
-    ```dart
-    class Project {
-      final String id;
-      final String name;
+---
 
-      const Project({
-        required this.id,
-        required this.name,
-      });
+## `08 / LET'S CONNECT`
 
-      factory Project.fromJson(Map<String, dynamic> json) {
-        return Project(
-          id: json['id'] as String,
-          name: json['name'] as String,
-        );
-      }
-    }
+\<div align="center">
 
-    abstract interface class ProjectRepository {
-      Future<List<Project>> getProjects();
-    }
-    ```
+I'm always interested in technology, engineering discussions, and opportunities to build meaningful software.
 
-    </details>
+\<a href="[https://www.linkedin.com/in/osama-altuhaif](https://www.linkedin.com/in/osama-altuhaif)"> \<img src="[https://img.shields.io/badge/LinkedIn-Osama_Altuhaif-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Osama_Altuhaif-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
 
-    <details>
-    <summary><strong>PostgreSQL - Relational Schema</strong></summary>
+\<a href="mailto\:TuhaifSoft\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-TuhaifSoft%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-TuhaifSoft%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-    ```sql
-    CREATE TABLE projects (
-        id UUID PRIMARY KEY,
-        project_name VARCHAR(160) NOT NULL,
-        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-    );
+\<a href="[https://github.com/OsamaAltuhaif](https://github.com/OsamaAltuhaif)">
+\<img src="[https://img.shields.io/badge/GitHub-OsamaAltuhaif-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-OsamaAltuhaif-181717?style=for-the-badge\&logo=github)" />
+\</a>
 
-    CREATE INDEX idx_projects_created_at
-        ON projects (created_at);
-    ```
+\<br/>
 
-    </details>
-    """).strip()
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:0E7490,100:07111F&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:22D3EE,50:0E7490,100:07111F\&height=120\&section=footer)" width="100%" />
 
+\<sub>Designed with purpose · Engineered with curiosity · Built to evolve\</sub>
 
-# ============================================================
-# GITHUB ANALYTICS
-# ============================================================
-
-def build_analytics() -> str:
-
-    username = PROFILE.username
-
-    return dedent(f"""
-    ## 📊 GitHub Analytics
-
-    <div align="center">
-
-    <img
-      src="https://github-readme-stats.vercel.app/api?username={username}&show_icons=true&theme=tokyonight&hide_border=true"
-      height="180"
-      alt="GitHub Statistics"
-    />
-
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username={username}&layout=compact&theme=tokyonight&hide_border=true"
-      height="180"
-      alt="Top Languages"
-    />
-
-    <img
-      src="https://github-readme-streak-stats.herokuapp.com/?user={username}&theme=tokyonight&hide_border=true"
-      width="75%"
-      alt="GitHub Contribution Streak"
-    />
-
-    </div>
-    """).strip()
-
-
-# ============================================================
-# FOOTER
-# ============================================================
-
-def build_footer() -> str:
-
-    return dedent(f"""
-    ## 📡 Contact & Collaboration
-
-    | Channel | Information |
-    |---|---|
-    | Name | {PROFILE.name} |
-    | Location | {PROFILE.location} |
-    | Email | [{PROFILE.email}](mailto:{PROFILE.email}) |
-    | LinkedIn | [Professional Profile]({PROFILE.linkedin}) |
-    | GitHub | [Repositories]({PROFILE.github}) |
-
-    <div align="center">
-
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:00D8FF,55:0F2942,100:090D16&height=120&section=footer"
-      width="100%"
-      alt="Profile Footer"
-    />
-
-    </div>
-    """).strip()
-
-
-# ============================================================
-# DOCUMENT ASSEMBLY
-# ============================================================
-
-def generate_readme() -> str:
-
-    document = MarkdownBuilder()
-
-    sections = [
-        build_header(),
-        build_about(),
-        build_architecture(),
-        "## 🛠️ Technology Stack\n\n"
-        + create_technology_section(),
-        build_database_section(),
-        build_code_examples(),
-        build_engineering_standards(),
-        build_analytics(),
-        build_footer(),
-    ]
-
-    for index, section in enumerate(sections):
-
-        document.add(section)
-
-        if index < len(sections) - 1:
-            document.divider()
-
-    return document.build()
-
-
-# ============================================================
-# VALIDATION & FILE GENERATION
-# ============================================================
-
-def validate_profile(content: str) -> None:
-
-    required = [
-        PROFILE.name,
-        PROFILE.github,
-        PROFILE.email,
-        "Technology Stack",
-        "Database Engineering",
-    ]
-
-    missing = [
-        item for item in required
-        if item not in content
-    ]
-
-    if missing:
-        raise ValueError(
-            f"README validation failed: {missing}"
-        )
-
-
-def main() -> None:
-
-    content = generate_readme()
-
-    validate_profile(content)
-
-    output_path = Path(PROFILE.output)
-
-    output_path.write_text(
-        content,
-        encoding="utf-8",
-        newline="\n",
-    )
-
-    print("=" * 60)
-    print("       TUHAIFSOFT | PROFILE GENERATOR")
-    print("=" * 60)
-
-    print(f"Output: {output_path.resolve()}")
-    print(f"Lines: {len(content.splitlines()):,}")
-    print(f"Characters: {len(content):,}")
-    print(f"Size: {output_path.stat().st_size:,} bytes")
-
-    print("=" * 60)
-    print("README generated and validated successfully.")
-    print("=" * 60)
-
-
-if __name__ == "__main__":
-    main()
+\</div>
